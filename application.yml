@@ -12,7 +12,8 @@ spring:
     hibernate:
       ddl-auto: update
     database-platform: org.hibernate.dialect.MySQLDialect
-
+ config:
+   import: optional:configserver:http://localhost:8095
 eureka:
   client:
     register-with-eureka: true
